@@ -3,7 +3,7 @@
 <!-- ===================================================================== -->
 
 <div align="center">
-  <img src="./assets/name-3d.svg" width="100%" alt="Salagundi Adikeshava Reddy" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:450A0A,35:991B1B,70:DC2626,100:FB7185&height=220&section=header&text=Salagundi%20Adikeshava%20Reddy&fontSize=44&fontColor=FFFFFF&fontAlignY=44&animation=fadeIn" width="100%" alt="Salagundi Adikeshava Reddy" />
 </div>
 
 <br />
