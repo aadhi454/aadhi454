@@ -107,8 +107,8 @@ Browse my active builds, experiments, and open-source repositories directly on G
 ## GitHub Activity & Metrics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=aadhi454&show_icons=true&include_all_commits=true&bg_color=0B0F17&border_color=1E293B&title_color=38BDF8&icon_color=3B82F6&text_color=CBD5E1&border_radius=12" alt="GitHub Statistics for aadhi454" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadhi454&layout=compact&langs_count=6&bg_color=0B0F17&border_color=1E293B&title_color=38BDF8&text_color=CBD5E1&border_radius=12" alt="Most Used Programming Languages for aadhi454" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aadhi454&theme=github_dark" alt="GitHub Statistics for aadhi454" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aadhi454&theme=github_dark" alt="Most Used Programming Languages for aadhi454" />
 </div>
 
 <br />
@@ -121,7 +121,7 @@ Browse my active builds, experiments, and open-source repositories directly on G
 <br />
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aadhi454&bg_color=0B0F17&color=94A3B8&line=38BDF8&point=3B82F6&area=true&area_color=2563EB&title_color=38BDF8&border_color=1E293B&radius=12&hide_border=false" alt="GitHub Contribution Activity Graph for aadhi454" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aadhi454&theme=github_dark" alt="GitHub Contribution Activity Graph for aadhi454" />
 </div>
 
 ---
