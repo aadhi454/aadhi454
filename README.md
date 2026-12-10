@@ -3,13 +3,13 @@
 <!-- ===================================================================== -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:060911,50:0F172A,100:0C4A6E&height=210&section=header&text=Salagundi%20Adikeshava%20Reddy&fontSize=42&fontColor=F8FAFC&fontAlignY=42&desc=AI%20%26%20Data%20Science%20Engineer&descSize=19&descAlignY=66&animation=fadeIn" width="100%" alt="Salagundi Adikeshava Reddy — AI & Data Science Engineer" />
+  <img src="./assets/name-3d.svg" width="100%" alt="Salagundi Adikeshava Reddy" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1100&color=38BDF8&center=true&vCenter=true&width=680&height=42&lines=AI+%26+Data+Science+Engineer;Building+AI-Powered+Products;Exploring+Generative+AI+%26+LLMs;Turning+Ideas+into+Real-World+Solutions" alt="Animated role highlights" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1100&color=38BDF8&center=true&vCenter=true&width=680&height=42&lines=Building+AI-Powered+Products;Exploring+Generative+AI+%26+LLMs;Turning+Ideas+into+Real-World+Solutions" alt="Animated role highlights" />
 </div>
 
 ---
@@ -151,10 +151,6 @@ Open to collaborating on ambitious AI builds, software engineering projects, hac
 </div>
 
 <br />
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=aadhi454&label=Profile+Views&color=0284C7&style=flat-square" alt="Profile Visitor Counter" />
-</div>
 
 ---
 
