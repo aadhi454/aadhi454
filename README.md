@@ -164,7 +164,4 @@ Open to collaborating on ambitious AI builds, software engineering projects, hac
   <p>
     <em>"Ever tried. Ever failed. No matter. Try again. Fail again. Fail better."</em>
   </p>
-  <p>
-    <sub>— Samuel Beckett, <em>Worstward Ho</em> (1983).</sub>
-  </p>
 </div>
