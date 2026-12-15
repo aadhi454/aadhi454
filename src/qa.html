@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><title>Viewport checks</title><style>body{margin:0}iframe{border:none;display:block}pre{white-space:pre-wrap;font:16px monospace;margin:0}</style><pre>Running</pre><iframe title="Portfolio"></iframe>
+<script>
+const fr=document.querySelector('iframe'),q=location.search.slice(1).split(',')
+fr.width=Number(q[0]);fr.height=Number(q[1])
+fr.onload=()=>{
+ const w=fr.contentWindow,d=w.document,result=document.querySelector('pre'),p=w.performance,stats={width:w.innerWidth,height:w.innerHeight},o=new w.PerformanceObserver(list=>{for(let e of list.getEntries()){if(e.entryType==='largest-contentful-paint')stats.lcp=e.startTime;if(e.entryType==='layout-shift'&&!e.hadRecentInput){stats.cls=(stats.cls||0)+e.value;stats.shiftTime=e.startTime}}})
+ ;['largest-contentful-paint','layout-shift'].forEach(type=>o.observe({type,buffered:true}))
+ w.addEventListener('error',e=>stats.error=e.message)
+ const s=d.createElement('script');s.src='axe.min.js'
+ s.onload=async()=>{
+ await d.fonts.ready
+ await new Promise(done=>setTimeout(done,1800))
+ stats.overflow=d.documentElement.scrollWidth-d.documentElement.clientWidth
+ stats.gl=!!d.createElement('canvas').getContext('webgl2');stats.mem=w.navigator.deviceMemory;stats.graphics=d.querySelector('canvas').style.opacity||'fallback'
+ stats.paint=p.getEntriesByType('paint').map(e=>[e.name,e.startTime]);stats.cls=stats.cls||0
+ const audit=async()=>{let a=await w.axe.run(d);return {passes:a.passes.length,violations:a.violations.map(v=>[v.id,v.nodes[0].target])}}
+ o.disconnect();stats.axe=await audit()
+ let buttons=[...d.querySelectorAll('.show')]
+ stats.dialogs=0
+ for(let b of buttons){b.click();if(d.querySelector('dialog').open&&d.querySelector('#caseTitle'))stats.dialogs++;d.querySelector('dialog button').click();await new Promise(done=>setTimeout(done,70))}
+ d.querySelector('[data-layout=list]').click();stats.list=d.querySelector('.projects').classList.contains('list')
+ d.querySelector('[data-layout=gallery]').click();stats.grid=!d.querySelector('.projects').classList.contains('list')
+ stats.links=[...d.querySelectorAll('a[href^="#"]')].every(a=>!!d.querySelector(a.hash))
+ stats.details=[...d.querySelectorAll('summary')].every(n=>{let open=n.parentNode.open;n.click();let ok=open!==n.parentNode.open;n.click();return ok})
+ result.innerText=JSON.stringify(stats)
+ }
+ d.body.appendChild(s)
+}
+fr.src='/'
+</script></html>
