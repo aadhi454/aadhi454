@@ -27,6 +27,7 @@ My work sits at the intersection of **Artificial Intelligence, Machine Learning,
 | **[PaperCompare AI](https://github.com/aadhi454/PaperCompare-MultiAgent)** | A research assistant that compares papers, cites source pages and flags incompatible experiments. [Live demo](https://papercompare-multiagent.streamlit.app/) <br> `LangGraph` `Gemini` `ChromaDB` |
 | **[ClaimKavach](https://github.com/aadhi454/CLAIMKAVACH-INSURANCE)** | A local claims checklist and review dashboard. Our Colossus 3.0 team demonstrated 17 checks on fictional insurance cases. <br> `Python` `SQLite` `React` |
 | **[NEURA](https://github.com/aadhi454/neura-ai)** | A voice assistant prototype that transcribes speech and remembers the context of earlier study sessions. <br> `Whisper` `FastAPI` `SQLite` |
+| **[SpecTrace](https://github.com/aadhi454/SPECTRACE)** | An industrial product intelligence workbench that filters hardware by deterministic specifications and grounds datasheet answers in citations. <br> `TypeScript` `React` `SQLite` |
 
 [Explore all public repositories](https://github.com/aadhi454?tab=repositories)
 
