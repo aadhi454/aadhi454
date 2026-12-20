@@ -20,18 +20,9 @@ My work sits at the intersection of **Artificial Intelligence, Machine Learning,
 
 ## Selected projects
 
-### [TypeDrift — AI Access Rally](https://github.com/aadhi454/TypeDrift-AI-Access-Rally)
-
-[![TypeDrift gameplay showing the waterfront race, KEEP LEFT sign and OCR correction panel](assets/typedrift-rally.webp)](https://prajwal-6364.github.io/typedrift-access-rally/)
-
-Players correct misread city signs to accelerate through a race. For our **Intel Game for Good 2026** team, I built the native OpenVINO OCR pipeline, benchmarked accuracy and latency, and coordinated integration and release.
-
-The Windows edition reads signs locally on the CPU. The browser edition uses preverified text for practice.
-
-**[Play in browser](https://prajwal-6364.github.io/typedrift-access-rally/) · [Source code](https://github.com/aadhi454/TypeDrift-AI-Access-Rally) · [OCR benchmarks](https://github.com/aadhi454/TypeDrift-AI-Access-Rally/blob/main/ai/benchmark-a3-linux.json)**
-
 | Project | What I built |
 | :--- | :--- |
+| **[TypeDrift — AI Access Rally](https://github.com/aadhi454/TypeDrift-AI-Access-Rally)** | An accessible OCR racing game that helps players verify and restore misread city signs. [Play demo](https://prajwal-6364.github.io/typedrift-access-rally/) <br> `OpenVINO` `OCR` `Three.js` |
 | **[MONTRO](https://github.com/aadhi454/quant-risk-analysis)** | A quantitative risk dashboard that simulates possible price paths and visualises downside risk. <br> `NumPy` `FastAPI` `React` |
 | **[PaperCompare AI](https://github.com/aadhi454/PaperCompare-MultiAgent)** | A research assistant that compares papers, cites source pages and flags incompatible experiments. [Live demo](https://papercompare-multiagent.streamlit.app/) <br> `LangGraph` `Gemini` `ChromaDB` |
 | **[ClaimKavach](https://github.com/aadhi454/CLAIMKAVACH-INSURANCE)** | A local claims checklist and review dashboard. Our Colossus 3.0 team demonstrated 17 checks on fictional insurance cases. <br> `Python` `SQLite` `React` |
