@@ -149,3 +149,29 @@ footer{gap:16px}footer .brand{font-size:0}footer a:not(.brand){font-size:.9rem}.
 .sample b{display:block;padding:16px;border:2px solid #fafafa;border-radius:6px;background:#125164;color:white;text-align:center;font:700 1.5rem monospace;margin:14px auto;letter-spacing:.09em}
 .sample input{width:100%;border:1px solid #7c829f;padding:12px;font:1rem monospace;color:white;background:#1b2040;border-radius:8px}
 .sample output{display:block;color:#84f7ff;font-size:.94rem;margin-top:12px}
+
+/* Evidence-first case studies */
+.work-intro{max-width:730px;margin:0 0 36px;color:#595653;font-size:1.04rem;line-height:1.6}
+.revisit{grid-column:1/-1}
+.revisit .art,.revisit .scene{aspect-ratio:2.05;background:#e4ede8}
+.revisit .scene{padding:3%;box-sizing:border-box}
+.revisit-cover{width:100%;height:100%;object-fit:contain;display:block;filter:drop-shadow(0 10px 28px #152d2833);border-radius:8px}
+.private-note{font-size:.85rem;color:#64605c}
+.case-link{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer}
+.proof-shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0 28px;align-items:start}
+.proof-shots figure{margin:0;min-width:0}
+.proof-shots figure:first-child{grid-column:1/-1}
+.proof-shots img{width:100%;max-height:500px;object-fit:contain;background:#ecebe6;border-radius:10px;display:block}
+.proof-shots figcaption{font-size:.82rem;color:#5d5956;margin-top:8px;line-height:1.45}
+.content video{display:block;width:100%;aspect-ratio:16/9;background:#151515;border-radius:12px;margin:12px 0}
+.architecture{padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;counter-reset:flow;margin:15px 0 28px}
+.architecture li{position:relative;border:1px solid #d5d1cb;border-radius:10px;padding:17px 14px;background:#f4f2ee;counter-increment:flow;min-width:0}
+.architecture li::before{content:counter(flow,decimal-leading-zero);color:#a3202d;font-size:.78rem;display:block;margin-bottom:8px;font-weight:700}
+.architecture strong,.architecture span{display:block}
+.architecture span{font-size:.88rem;line-height:1.45;color:#514d48;margin-top:6px}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin:15px 0}
+.metrics>div{background:#f4f2ee;border-radius:10px;padding:14px;border:1px solid #dad6ce}
+.metrics b{font-size:clamp(1.4rem,4vw,2.3rem);color:#a3202d;display:block;line-height:1.05;margin-bottom:10px}
+.metrics strong{font-size:.9rem;display:block}
+.metrics p{font-size:.82rem!important;line-height:1.45!important;margin:8px 0 0!important}
+@media(max-width:620px){.revisit .art,.revisit .scene{aspect-ratio:1.42}.proof-shots,.architecture{grid-template-columns:1fr}.proof-shots figure:first-child{grid-column:auto}.metrics{grid-template-columns:1fr 1fr}.work-intro{margin-bottom:22px}}

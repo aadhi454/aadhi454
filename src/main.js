@@ -119,7 +119,8 @@ all('.show').forEach(btn=>btn.onclick=()=>{
  dialog.showModal();dialog.scrollTop=0;lenis?.stop()
  if(!reduce.matches)animate(dialog,{opacity:[0,1],y:[24,0],duration:320,ease:'outQuart'})
 })
-dialog.onclose=()=>{lenis?.start();modalTrigger?.focus({preventScroll:true})}
+all('[data-case]').forEach(btn=>btn.onclick=()=>btn.closest('article').querySelector('.show').click())
+dialog.onclose=()=>{$('.content').replaceChildren();lenis?.start();modalTrigger?.focus({preventScroll:true})}
 dialog.onclick=e=>{if(e.target===dialog){let b=dialog.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close()}}
 $('.copy').onclick=async()=>{
  const a=$('.mail a'),status=$('[role=status]')

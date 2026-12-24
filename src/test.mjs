@@ -6,12 +6,17 @@ import {raster} from './raster.mjs'
 import projects from './projects.mjs'
 const html=readFileSync('dist/index.html','utf8')
 test('Every case study has a project link, problem, implementation, role and stack',()=>{
- assert.equal(projects.length,5)
- for(const p of projects)for(const key of ['title','repo','problem','build','role','stack'])assert.ok(p[key]&&html.includes(p[key]))
- assert.equal(new Set(projects.map(p=>p.key)).size,5)
+ assert.equal(projects.length,6)
+ for(const p of projects)for(const key of ['title','problem','build','role','stack'])assert.ok(p[key]&&html.includes(p[key]))
+ assert.equal(new Set(projects.map(p=>p.key)).size,6)
+})
+test('Evidence includes diagrams and keeps private sources private',()=>{
+ assert.equal((html.match(/class="architecture"/g)||[]).length,6)
+ assert.doesNotMatch(html,/github\.com\/aadhi454\/revisit-saas/)
+ assert.match(html,/Fictional demonstration data/i)
 })
 test('Internal links and local files resolve',()=>{
- for(const [,v] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
+ for(const [,v] of html.matchAll(/(?:href|src|poster)="([^"]+)"/g)){
   if(v.startsWith('#'))assert.ok(html.includes('id="'+v.slice(1)+'"'))
   else if(!/^(https:|mailto:)/.test(v))assert.ok(existsSync('dist/'+v),v)
  }
