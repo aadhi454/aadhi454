@@ -1,7 +1,7 @@
-<a href="https://aadhi454.salagundi-ad-1079.chatgpt.site"><img src="assets/aadhi-profile.webp" width="100%" alt="Salagundi Adikeshava Reddy — AI &amp; Software Developer in Bengaluru. Open my portfolio."></a>
+<a href="https://adikeshava-reddy.onrender.com"><img src="assets/aadhi-profile.webp" width="100%" alt="Salagundi Adikeshava Reddy — AI &amp; Software Developer in Bengaluru. Open my portfolio."></a>
 
 <p align="center">
-  <strong><a href="https://aadhi454.salagundi-ad-1079.chatgpt.site">Portfolio</a> &nbsp; · &nbsp; <a href="https://aadhi454.salagundi-ad-1079.chatgpt.site/Adikeshava-Reddy.pdf">Résumé</a> &nbsp; · &nbsp; <a href="https://github.com/aadhi454?tab=repositories">Repositories</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/aadhi-keshava-reddy-79896b354">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:salagundiadikeshavareddy@gmail.com">Email</a></strong>
+  <strong><a href="https://adikeshava-reddy.onrender.com">Portfolio</a> &nbsp; · &nbsp; <a href="https://adikeshava-reddy.onrender.com/Adikeshava-Reddy.pdf">Résumé</a> &nbsp; · &nbsp; <a href="https://github.com/aadhi454?tab=repositories">Repositories</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/aadhi-keshava-reddy-79896b354">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:salagundiadikeshavareddy@gmail.com">Email</a></strong>
 </p>
 
 <p align="center">
@@ -75,7 +75,7 @@ Right now, I am focused on building AI-powered products, experimenting with Gene
 
 Open to collaborating on ambitious AI builds, software engineering projects, hackathons, and early-stage startup ideas.
 
-**[Portfolio](https://aadhi454.salagundi-ad-1079.chatgpt.site) &nbsp; · &nbsp; [GitHub](https://github.com/aadhi454) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/aadhi-keshava-reddy-79896b354) &nbsp; · &nbsp; [Email](mailto:salagundiadikeshavareddy@gmail.com)**
+**[Portfolio](https://adikeshava-reddy.onrender.com) &nbsp; · &nbsp; [GitHub](https://github.com/aadhi454) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/aadhi-keshava-reddy-79896b354) &nbsp; · &nbsp; [Email](mailto:salagundiadikeshavareddy@gmail.com)**
 
 ---
 
